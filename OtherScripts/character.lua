@@ -1,10 +1,11 @@
 local character = {}
 function character.load()
+    character.sprite = love.graphics.newImage('Assets/Images/Entities/Andy.png')
     character.x = 30
     character.y = 45
     character.health = 100
-    character.width = love.graphics.getWidth() / 30
-    character.height = love.graphics.getHeight() / 30
+    character.width = 5
+    character.height = 5
     character.speed = 300
     character.damaging = false
 end
@@ -47,7 +48,7 @@ function character.draw()
     else
         love.graphics.setColor(255,255,255)
     end
-    love.graphics.rectangle('fill', character.x, character.y, character.width, character.height) 
+    love.graphics.draw(character.sprite,character.x,character.y,0,character.width,character.height) 
 end
 
 

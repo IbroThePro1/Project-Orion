@@ -19,8 +19,11 @@ function EscapeMenu.keypressed(key)
 end
 
 function EscapeMenu.draw()
+local width, height = love.graphics.getDimensions()
+local size = math.min(width, height)
     if EscapeMenu.Active == true and MainMenu.Active == false then
         love.graphics.setColor(0.42,0.42,0.42,0.4)
+        
         love.graphics.rectangle('fill',
             EscapeMenu.Dimension.x - EscapeMenu.Dimension.width /2,
             EscapeMenu.Dimension.y - EscapeMenu.Dimension.height /2,
@@ -28,10 +31,12 @@ function EscapeMenu.draw()
             EscapeMenu.Dimension.height,
             70
          )
+        love.graphics.setColor(1,1,1,0.5)
+        love.graphics.rectangle("fill",0,0, size, size)
         love.graphics.setColor(1,1,1,1)
          love.graphics.setFont(GameFont)
         love.graphics.print(
-           'Quit Game',
+           'Quit Game', 
             EscapeMenu.Dimension.x - EscapeMenu.Dimension.width /4 ,
             EscapeMenu.Dimension.y + 100,
             nil,

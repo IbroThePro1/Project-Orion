@@ -23,8 +23,9 @@ function MainMenu.keypressed(key)
 end
 function MainMenu.draw()
     if MainMenu.Active == true then
-        love.graphics.draw(MainMenu.Button.Image,)
-        love.graphics.draw()
+       -- love.graphics.draw(MainMenu.Button.Image,)
+        --love.graphics.draw()
+    end
 end
 
 return MainMenu
